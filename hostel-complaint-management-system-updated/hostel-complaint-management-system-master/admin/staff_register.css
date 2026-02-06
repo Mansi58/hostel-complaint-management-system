@@ -1,0 +1,163 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins, sans-serif;
+    background-image: url("https://w0.peakpx.com/wallpaper/146/516/HD-wallpaper-black-texture-with-purple-neon-lines-black-abstract-background-purple-neon-lines-3d-black-background-3d-polygons-texture.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* Overlay */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(4px);
+}
+
+/* CENTER BOX */
+.main-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card Box */
+.form-box {
+    width: 450px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 20px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    text-align: left;
+    color: white;
+}
+
+/* Title */
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Inputs */
+.form-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #00aaff;
+    background: rgba(255,255,255,0.20);
+    color: white;
+    outline: none;
+    font-size: 16px;
+}
+
+/* CLOSED SELECT */
+.form-box select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #00aaff;
+    background: rgba(255,255,255,0.20);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* OPEN DROPDOWN */
+.form-box select option {
+    background: rgba(0,140,255,0.60);
+    color: white;
+    padding: 10px;
+}
+
+.form-box select option:hover {
+    background: rgba(0,170,255,0.80);
+}
+
+.form-box select option:checked {
+    background: rgba(0,170,255,1);
+    color: white;
+}
+
+/* MAIN BUTTON (Blue) */
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    background: #00aaff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-top: 12px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.form-box button:hover {
+    background: #00cfff;
+}
+
+/* BLUE GO BACK BUTTON */
+.back-btn {
+    width: 100%;
+    padding: 12px;
+    background: #00aaff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-top: 12px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.back-btn:hover {
+    background: #00cfff;
+}.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #00aaff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.submit-btn:hover {
+    background: #00cfff;
+}
+
+.back-btn {
+    width: 100%;
+    padding: 12px;
+    background: #00aaff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.back-btn:hover {
+    background: #00cfff;
+}
+
